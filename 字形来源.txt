@@ -1,5 +1,8 @@
-楷书范字采用 Hanzi Writer Data 2.0.1（chanind/hanzi-writer-data），笔画轮廓与中线来自 Make Me a Hanzi（skishore/makemeahanzi），基于文鼎字体，许可见 ARPHICPL.TXT。项目将轮廓与笔画中线转换为逐帧字样。课程提示由本项目编写，未采用门店老师手写素材。
+田字格范字裁自用户提供的教材第 23、24、25 页，笔画展示裁自配套笔画页。
+当前楷书快写静态字形与词句按楷体栅格化。动画沿用原版本的逐笔时间数据，原数据出处和许可如下。
+原版动画数据采用 Hanzi Writer Data 2.0.1（chanind/hanzi-writer-data），笔画轮廓与中线来自 Make Me a Hanzi（skishore/makemeahanzi），基于文鼎字体，许可见 ARPHICPL.TXT。项目将轮廓与笔画中线转换为逐帧字样。课程提示由本项目编写，未采用门店老师手写素材。
 教学编排参考教育部《中小学书法教育指导纲要》关于读帖、临写、比较和在日常书写中应用的要求。
 https://github.com/chanind/hanzi-writer-data
 https://github.com/skishore/makemeahanzi
 https://www.moe.gov.cn/srcsite/A26/s8001/201301/t20130125_147389.html
+

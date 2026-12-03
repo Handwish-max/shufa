@@ -1,0 +1,1 @@
+<view class="shell"><view class="head">{{name}}</view><view class="title">跟老师练</view><video wx:if="{{!failed}}" class="player" src="/teacher/lesson.mp4" direction="90" object-fit="contain" controls="{{true}}" binderror="failed"/><button wx:if="{{failed}}" bindtap="retry">视频未能播放，点此重试</button><view class="tip">准备纸笔，先看老师的起笔和收笔。点暂停，在纸上跟写一遍。</view></view>

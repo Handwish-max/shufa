@@ -1,0 +1,17 @@
+{
+  "pages": [
+    "pages/main/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "汉中赵汝飞练字",
+    "navigationBarBackgroundColor": "#faf8f2"
+  },
+  "subpackages": [
+    {
+      "root": "teacher",
+      "pages": [
+        "watch"
+      ]
+    }
+  ]
+}

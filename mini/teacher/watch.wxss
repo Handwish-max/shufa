@@ -1,0 +1,2 @@
+@import "../pages/main/index.wxss";
+.player{display:block;width:100%;height:calc(56.25vw - 25px);max-height:257px;background:#212621}
